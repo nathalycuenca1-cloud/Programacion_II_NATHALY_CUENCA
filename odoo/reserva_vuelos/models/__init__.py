@@ -1,1 +1,4 @@
-from ...equipo_prestamos.models import cliente
+from . import categoria_vuelo
+from . import cliente
+from . import vuelo
+from . import reserva

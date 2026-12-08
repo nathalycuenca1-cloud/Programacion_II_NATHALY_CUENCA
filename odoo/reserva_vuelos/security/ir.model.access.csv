@@ -1,2 +1,5 @@
 id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
 access_reserva_vuelos_cliente,reserva_vuelos.cliente,model_reserva_vuelos_cliente,base.group_user,1,1,1,1
+access_reserva_vuelos_categoria_vuelo,reserva_vuelos.categoria_vuelo,model_reserva_vuelos_categoria_vuelo,base.group_user,1,1,1,1
+access_reserva_vuelos_vuelo,reserva_vuelos.vuelo,model_reserva_vuelos_vuelo,base.group_user,1,1,1,1
+access_reserva_vuelos_reserva,reserva_vuelos.reserva,model_reserva_vuelos_reserva,base.group_user,1,1,1,1

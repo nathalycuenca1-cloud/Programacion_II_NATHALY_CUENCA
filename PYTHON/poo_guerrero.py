@@ -1,4 +1,13 @@
-from 17_poo_guerrero import Guerrero
+class Guerrero:
+    nombre: str
+
+    def __init__(self, nombre: str):
+        self.nombre = nombre
+
+    def presentarse(self):
+        print("mi poderoso nombre es:", self.nombre)
+
+
 class saiyajin(Guerrero):
     def __init__(self, nombre:str):
         super().__init__(nombre)

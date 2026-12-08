@@ -10,6 +10,9 @@
     'data': [
         'security/ir.model.access.csv',
         'views/cliente_views.xml',
+        'views/categoria_vuelo_views.xml',
+        'views/vuelo_views.xml',
+        'views/reserva_views.xml',
     ],
     'application': True,
 }

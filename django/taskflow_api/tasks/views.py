@@ -77,7 +77,7 @@ def task_create(request):
     else:
         form = TaskForm()
 
-    return render(request, "tasks/task_form.html", {"form": form, "modo": "crear"})
+    return render(request, "tasks/tasks_form.html", {"form": form, "modo": "crear"})
 
 def project_create(request):
     if request.method == "POST":

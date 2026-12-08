@@ -1,6 +1,10 @@
-python odoo/odoo-bin --config=odoo-dev.conf -u equipo_prestamos -d odoo19_dev --stop-after-init
+Actualizar el módulo equipo_prestamos:
 
-modelos y seguridad en Odoo 
-construcicon de modelos 
+cd /home/alumnos/Documents/Programacion_II_Nathaly_Cuenca/odoo19-dev
+venv/bin/python odoo/odoo-bin -c odoo-dev.conf -d odoo19_dev -u equipo_prestamos --stop-after-init
 
-holsss:
+Abrir la shell de Odoo y ejecutar la consulta_modelos.py:
+
+cd /home/alumnos/Documents/Programacion_II_Nathaly_Cuenca/odoo19-dev
+venv/bin/python odoo/odoo-bin shell -c odoo-dev.conf -d odoo19_dev --shell-file=/home/alumnos/Programacion_2_NATHALY_CUENCA/odoo/equipo_prestamos/scrips/consulta_modelos.py
+

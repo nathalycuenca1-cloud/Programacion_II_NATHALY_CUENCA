@@ -7,10 +7,6 @@ class Equipo(models.Model):
 
     name = fields.Char(string='Nombre', required=True)
     codigo = fields.Char(string='Código de inventario')
-    marca_id = fields.Many2one(
-        'equipo.prestamos.marca',
-        string='Marca',
-    )
     categoria = fields.Selection([
         ('laptop', 'Laptop'),
         ('proyector', 'Proyector'),
@@ -27,4 +23,10 @@ class Equipo(models.Model):
         comodel_name='equipo.prestamos.prestamo',
         inverse_name='equipo_id',
         string='Historial de préstamos',
+    )
+    marca_id = fields.Many2one(
+        comodel_name='equipo.prestamos.marca',
+        string='Marca',
+        ondelete='restrict',
+        index=True,
     )

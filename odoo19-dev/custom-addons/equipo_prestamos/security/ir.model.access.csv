@@ -1,5 +1,0 @@
-id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
-access_equipo_prestamos_equipo,access_equipo_prestamos_equipo,model_equipo_prestamos_equipo,base.group_user,1,1,1,1
-access_equipo_prestamos_marca,access_equipo_prestamos_marca,model_equipo_prestamos_marca,base.group_user,1,1,1,1
-access_equipo_prestamos_etiqueta,access_equipo_prestamos_etiqueta,model_equipo_prestamos_etiqueta,base.group_user,1,1,1,1
-access_equipo_prestamos_prestamo,access_equipo_prestamos_prestamo,model_equipo_prestamos_prestamo,base.group_user,1,1,1,1

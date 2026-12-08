@@ -66,7 +66,7 @@
           Desaparece de la barra si se queda sin hijos. -->
     <menuitem id="menu_equipo_prestamos_root"
               name="Préstamos de Equipos"
-              groups="equipo_prestamos.group_equipo_prestamos_user"
+              groups="base.group_user"
               sequence="10"/>
 
     <!-- ④b Menú hoja: parent → ④a,  action → ③ -->
@@ -75,5 +75,11 @@
               parent="menu_equipo_prestamos_root"
               action="action_equipo_prestamos_equipo"
               sequence="10"/>
+
+    <menuitem id="menu_equipo_prestamos_marca"
+              name="Marcas"
+              parent="menu_equipo_prestamos_root"
+              action="gestion_prestamo.action_window"
+              sequence="20"/>
 
 </odoo>
